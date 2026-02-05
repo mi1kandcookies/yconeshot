@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Sample 10-K FY2023",
+    "type": "SEC_FILING",
+    "content": "FINANCIAL STATEMENTS\n\nBalance Sheet (as of Dec 31, 2023):\nCash and cash equivalents: $500M\nAccounts receivable: $300M\nInventory: $200M\nTotal current assets: $1,000M\n\nProperty, plant, equipment: $800M\nGoodwill: $400M\nTotal assets: $2,200M\n\nCurrent liabilities: $400M\nLong-term debt: $600M\nTotal liabilities: $1,000M\nShareholders' equity: $1,200M\n\nIncome Statement (FY 2023):\nRevenue: $2,500M\nCost of goods sold: $1,500M\nGross profit: $1,000M\nOperating expenses: $600M\nOperating income: $400M\nInterest expense: $30M\nNet income: $270M\n\nCash Flow Statement (FY 2023):\nCash from operations: $350M\nCapital expenditures: -$150M\nFree cash flow: $200M\nDividends paid: -$50M\nDebt repayment: -$100M\n\nFootnotes:\n- Revenue recognition: Company recognizes revenue upon shipment\n- Goodwill: Acquired Company X in 2021 for $400M\n- Debt maturity: $200M due in 2025, $400M due in 2028\n- Share count: 100M shares outstanding",
+    "timestamp": "2024-02-15"
+  },
+  {
+    "name": "Q4 2023 Earnings Transcript",
+    "type": "EARNINGS_TRANSCRIPT",
+    "content": "CEO: We had a strong quarter with revenue growth of 12% year-over-year. Our new product line contributed significantly to this growth.\n\nCFO: Operating margins improved to 16% from 14% last year. We maintained strong cash generation with $90M in Q4 operating cash flow.\n\nAnalyst Question: What are your expectations for 2024?\n\nCEO: We expect continued growth driven by market expansion and new product launches. We're targeting 10-15% revenue growth for FY2024.\n\nCFO: We plan to invest $200M in capex next year to expand manufacturing capacity. We remain committed to our dividend and expect to reduce debt by another $100M.",
+    "timestamp": "2024-02-01"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "agents": [
+    {
+      "id": "raw_extractor",
+      "name": "Raw Extractor",
+      "status": "idle",
+      "type": "data-integrity",
+      "stage": 1
+    },
+    {
+      "id": "provenance_auditor",
+      "name": "Provenance Auditor",
+      "status": "idle",
+      "type": "data-integrity",
+      "stage": 1
+    },
+    {
+      "id": "feature_constructor",
+      "name": "Feature Constructor",
+      "status": "idle",
+      "type": "data-integrity",
+      "stage": 1
+    },
+    {
+      "id": "thesis_cash_flow",
+      "name": "Thesis: Cash Flow",
+      "status": "idle",
+      "type": "thesis",
+      "stage": 2
+    },
+    {
+      "id": "thesis_no_mgmt",
+      "name": "Thesis: No Mgmt",
+      "status": "idle",
+      "type": "thesis",
+      "stage": 2
+    },
+    {
+      "id": "thesis_credit",
+      "name": "Thesis: Credit Lens",
+      "status": "idle",
+      "type": "thesis",
+      "stage": 2
+    },
+    {
+      "id": "thesis_macro_shock",
+      "name": "Thesis: Macro Shock",
+      "status": "idle",
+      "type": "thesis",
+      "stage": 2
+    },
+    {
+      "id": "eval_optimist",
+      "name": "Optimist Evaluator",
+      "status": "idle",
+      "type": "evaluator",
+      "stage": 3
+    },
+    {
+      "id": "eval_skeptic",
+      "name": "Skeptic Evaluator",
+      "status": "idle",
+      "type": "evaluator",
+      "stage": 3
+    },
+    {
+      "id": "eval_forensic",
+      "name": "Forensic Accountant",
+      "status": "idle",
+      "type": "evaluator",
+      "stage": 3
+    },
+    {
+      "id": "eval_macro",
+      "name": "Macro Stressor",
+      "status": "idle",
+      "type": "evaluator",
+      "stage": 3
+    },
+    {
+      "id": "eval_breaker",
+      "name": "Model Breaker",
+      "status": "idle",
+      "type": "evaluator",
+      "stage": 3
+    },
+    {
+      "id": "eval_unknowns",
+      "name": "Unknowns Auditor",
+      "status": "idle",
+      "type": "evaluator",
+      "stage": 3
+    },
+    {
+      "id": "blind_judges",
+      "name": "Blind Judges",
+      "status": "idle",
+      "type": "judge",
+      "stage": 4
+    },
+    {
+      "id": "aggregator",
+      "name": "Decision Aggregator",
+      "status": "idle",
+      "type": "aggregation",
+      "stage": 5
+    }
+  ],
+  "run_id": null,
+  "last_updated": "2026-02-05T07:41:22.218831"
+}
